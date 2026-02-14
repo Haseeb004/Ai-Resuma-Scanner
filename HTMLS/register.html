@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - AI Resume Screener</title>
+    
+    <!-- Professional Fonts -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    
+    <!-- Bootstrap 5 (Is ke baghair design nahi chalega) -->
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet">
+    
+    <!-- Aapki Register CSS -->
+    <link rel="stylesheet" href="../CSS/register.css">
+</head>
+<body>
+
+    <div class="register-container">
+        <div class="register-card shadow">
+            <h3>Create HR Account</h3>
+            <p class="subtitle">Join us to automate your hiring process</p>
+            
+            <div class="input-group-custom">
+                <label class="form-label">Email address</label>
+                <input type="email" id="regEmail" class="form-control-custom" placeholder="name@company.com" required>
+            </div>
+            
+            <div class="input-group-custom">
+                <label class="form-label">Password</label>
+                <input type="password" id="regPass" class="form-control-custom" placeholder="Min. 6 characters" required>
+            </div>
+            
+            <!-- Professional Register Button -->
+            <button id="regBtn" class="btn-register">Register Now</button>
+            
+            <p class="footer-text">
+                Already have an account? <a href="./index.html">Login</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- JS Logic Connection -->
+    <script type="module" src="../JAVASCRIPT/register.js"></script>
+</body>
+</html>
